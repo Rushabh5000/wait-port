@@ -1,9 +1,9 @@
 {
-  "name": "wait-port",
+  "name": "@lowdep/wait-port",
   "version": "1.0.0",
   "description": "Wait until a port, URL, or file is available before continuing — cross-platform CI/script utility, zero dependencies",
   "bin": {
-    "wait-port": "./bin/wait-port.js"
+    "wait-port": "bin/wait-port.js"
   },
   "keywords": [
     "wait",
@@ -30,8 +30,18 @@
   "engines": {
     "node": ">=14"
   },
+  "files": [
+    "bin/"
+  ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/Rushabh5000/wait-port"
+    "url": "git+https://github.com/Rushabh5000/wait-port.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Rushabh5000/wait-port/issues"
+  },
+  "homepage": "https://github.com/Rushabh5000/wait-port#readme",
+  "publishConfig": {
+    "access": "public"
   }
 }
