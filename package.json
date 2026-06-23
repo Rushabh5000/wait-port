@@ -1,0 +1,27 @@
+{
+  "name": "wait-port",
+  "version": "1.0.0",
+  "description": "Wait until a port, URL, or file is available before continuing — cross-platform CI/script utility, zero dependencies",
+  "bin": {
+    "wait-port": "./bin/wait-port.js"
+  },
+  "keywords": [
+    "wait",
+    "wait-on",
+    "port",
+    "tcp",
+    "healthcheck",
+    "ci",
+    "cli",
+    "developer-tools",
+    "cross-platform",
+    "zero-dependencies"
+  ],
+  "author": "Rushabh Shah",
+  "license": "MIT",
+  "engines": { "node": ">=14" },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rushabh5000/wait-port"
+  }
+}
