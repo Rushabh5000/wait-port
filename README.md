@@ -1,5 +1,8 @@
 # wait-port
 
+![Zero dependencies](https://img.shields.io/badge/dependencies-0-brightgreen) ![Node](https://img.shields.io/badge/node-%3E%3D14-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
+
+
 Wait until a port, URL, or file becomes available — then exit. Cross-platform, zero dependencies.
 
 The classic "wait for the database/server to be ready before running tests" utility. Works in CI, Docker entrypoints, and `package.json` scripts.
@@ -113,3 +116,19 @@ wait-port  waiting for localhost:9999 to be ready...
 ## License
 
 MIT
+
+---
+
+## Keywords
+
+`wait for port` · `wait-on alternative` · `wait for server` · `healthcheck` · `ci wait` · `wait for service` · `tcp wait` · `docker entrypoint` · `cross-platform` · `zero dependencies`
+
+---
+
+<div align="center">
+
+**Built to solve, shared to help — Rushabh Shah 🛠️✨**
+
+<sub>One of 40+ zero-dependency developer CLI tools — no <code>node_modules</code>, ever.</sub>
+
+</div>

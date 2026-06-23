@@ -15,11 +15,21 @@
     "cli",
     "developer-tools",
     "cross-platform",
-    "zero-dependencies"
+    "zero-dependencies",
+    "wait for port",
+    "wait-on alternative",
+    "wait for server",
+    "ci wait",
+    "wait for service",
+    "tcp wait",
+    "docker entrypoint",
+    "zero dependencies"
   ],
   "author": "Rushabh Shah",
   "license": "MIT",
-  "engines": { "node": ">=14" },
+  "engines": {
+    "node": ">=14"
+  },
   "repository": {
     "type": "git",
     "url": "https://github.com/Rushabh5000/wait-port"
